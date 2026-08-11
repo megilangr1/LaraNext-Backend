@@ -1,0 +1,953 @@
+﻿{
+    "info":  {
+                 "name":  "Starter",
+                 "description":  null,
+                 "schema":  "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+             },
+    "item":  [
+                 {
+                     "name":  "Auth",
+                     "item":  [
+                                  {
+                                      "name":  "Register",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "auth":  {
+                                                                   "type":  "noauth"
+                                                               },
+                                                      "description":  "",
+                                                      "url":  {
+                                                                  "raw":  "{{api_url}}/register",
+                                                                  "protocol":  "",
+                                                                  "host":  [
+                                                                               "{{api_url}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "register"
+                                                                           ],
+                                                                  "query":  [
+
+                                                                            ],
+                                                                  "variable":  [
+
+                                                                               ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"name\": \"MeGGi\",\r\n    \"email\": \"meggi@mail.com\",\r\n    \"phone\": \"085723138500\",\r\n    \"user_type\": \"customer\",\r\n    \"password\": \"test1234\",\r\n    \"password_confirmation\": \"test1234\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Login",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+
+                                                                 ],
+                                                      "auth":  {
+                                                                   "type":  "noauth"
+                                                               },
+                                                      "description":  "",
+                                                      "url":  {
+                                                                  "raw":  "{{api_url}}/auth/login",
+                                                                  "protocol":  "",
+                                                                  "host":  [
+                                                                               "{{api_url}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "auth",
+                                                                               "login"
+                                                                           ],
+                                                                  "query":  [
+
+                                                                            ],
+                                                                  "variable":  [
+
+                                                                               ]
+                                                              },
+                                                      "body":  {
+                                                                   "mode":  "raw",
+                                                                   "raw":  "{\r\n    \"email\": \"test@mail.com\",\r\n    \"password\": \"test1234\"\r\n}",
+                                                                   "options":  {
+                                                                                   "raw":  {
+                                                                                               "language":  "json"
+                                                                                           }
+                                                                               }
+                                                               }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Me",
+                                      "request":  {
+                                                      "method":  "GET",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Accept",
+                                                                         "value":  "application/json",
+                                                                         "description":  "",
+                                                                         "disabled":  false,
+                                                                         "type":  "default"
+                                                                     }
+                                                                 ],
+                                                      "auth":  {
+                                                                   "type":  "bearer",
+                                                                   "bearer":  {
+                                                                                  "key":  "token",
+                                                                                  "value":  "{{bearer_token}}",
+                                                                                  "type":  "string"
+                                                                              }
+                                                               },
+                                                      "description":  "",
+                                                      "url":  {
+                                                                  "raw":  "{{api_url}}/auth/me",
+                                                                  "protocol":  "",
+                                                                  "host":  [
+                                                                               "{{api_url}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "auth",
+                                                                               "me"
+                                                                           ],
+                                                                  "query":  [
+
+                                                                            ],
+                                                                  "variable":  [
+
+                                                                               ]
+                                                              }
+                                                  }
+                                  },
+                                  {
+                                      "name":  "Logout",
+                                      "request":  {
+                                                      "method":  "POST",
+                                                      "header":  [
+                                                                     {
+                                                                         "key":  "Accept",
+                                                                         "value":  "application/json",
+                                                                         "description":  "",
+                                                                         "disabled":  false,
+                                                                         "type":  "default"
+                                                                     }
+                                                                 ],
+                                                      "auth":  {
+                                                                   "type":  "noauth"
+                                                               },
+                                                      "description":  "",
+                                                      "url":  {
+                                                                  "raw":  "{{api_url}}/logout",
+                                                                  "protocol":  "",
+                                                                  "host":  [
+                                                                               "{{api_url}}"
+                                                                           ],
+                                                                  "path":  [
+                                                                               "logout"
+                                                                           ],
+                                                                  "query":  [
+
+                                                                            ],
+                                                                  "variable":  [
+
+                                                                               ]
+                                                              }
+                                                  }
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "Master Data",
+                     "item":  [
+                                  {
+                                      "name":  "Users",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Index",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/users",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "users"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Create",
+                                                       "request":  {
+                                                                       "method":  "POST",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/users",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "users"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"name\": \"MeGGi\",\r\n    \"email\": \"meggi@mail.com\",\r\n    \"phone\": \"0857231345678\",\r\n    \"password\": \"test1234\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Show",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/users/4",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "users",
+                                                                                                "4"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Update",
+                                                       "request":  {
+                                                                       "method":  "PUT",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/users/3",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "users",
+                                                                                                "3"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"name\": \"MeGGi\",\r\n    \"email\": \"meggi@mail.com\",\r\n    \"phone\": \"0857231345678\",\r\n    \"password\": \"test1234\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Delete",
+                                                       "request":  {
+                                                                       "method":  "DELETE",
+                                                                       "header":  [
+
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/users/3",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "users",
+                                                                                                "3"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   }
+                                               ]
+                                  },
+                                  {
+                                      "name":  "Kecamatan",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Index",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kecamatan",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kecamatan"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Create",
+                                                       "request":  {
+                                                                       "method":  "POST",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kecamatan",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kecamatan"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"kode_kecamatan\": \"090\",\r\n    \"nama_kecamatan\": \"Test\",\r\n    \"keterangan\": \"Awok\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Show",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kecamatan/07d652cf-f244-4d96-9b5e-93c1bb2f8822",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kecamatan",
+                                                                                                "07d652cf-f244-4d96-9b5e-93c1bb2f8822"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Update",
+                                                       "request":  {
+                                                                       "method":  "PUT",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kecamatan/07d652cf-f244-4d96-9b5e-93c1bb2f8822",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kecamatan",
+                                                                                                "07d652cf-f244-4d96-9b5e-93c1bb2f8822"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"kode_kecamatan\": \"100\",\r\n    \"nama_kecamatan\": \"Teuing\",\r\n    \"keterangan\": \"Kecamatan Teuing\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Delete",
+                                                       "request":  {
+                                                                       "method":  "DELETE",
+                                                                       "header":  [
+
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kecamatan/07d652cf-f244-4d96-9b5e-93c1bb2f8822",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kecamatan",
+                                                                                                "07d652cf-f244-4d96-9b5e-93c1bb2f8822"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Ref List",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/references/kecamatan",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "references",
+                                                                                                "kecamatan"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   }
+                                               ]
+                                  },
+                                  {
+                                      "name":  "Kelurahan",
+                                      "item":  [
+                                                   {
+                                                       "name":  "Index",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kelurahan",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kelurahan"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Create",
+                                                       "request":  {
+                                                                       "method":  "POST",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kelurahan",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kelurahan"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"id_kecamatan\": \"a0b9373b-f24c-4209-806f-7b5dedc88301\",\r\n    \"kode_kelurahan\": \"090\",\r\n    \"nama_kelurahan\": \"Test\",\r\n    \"keterangan\": \"Awok\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Show",
+                                                       "request":  {
+                                                                       "method":  "GET",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kelurahan/768a6a8d-462a-4ed5-b959-48dea06b7ea1",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kelurahan",
+                                                                                                "768a6a8d-462a-4ed5-b959-48dea06b7ea1"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Update",
+                                                       "request":  {
+                                                                       "method":  "PUT",
+                                                                       "header":  [
+                                                                                      {
+                                                                                          "key":  "Accept",
+                                                                                          "value":  "application/json",
+                                                                                          "description":  "",
+                                                                                          "disabled":  false,
+                                                                                          "type":  "default"
+                                                                                      }
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kelurahan/f5e5aebd-7f9b-4fe3-8345-17aa2ba8c6b6",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kelurahan",
+                                                                                                "f5e5aebd-7f9b-4fe3-8345-17aa2ba8c6b6"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               },
+                                                                       "body":  {
+                                                                                    "mode":  "raw",
+                                                                                    "raw":  "{\r\n    \"nama_kelurahan\": \"XA\"\r\n}",
+                                                                                    "options":  {
+                                                                                                    "raw":  {
+                                                                                                                "language":  "json"
+                                                                                                            }
+                                                                                                }
+                                                                                }
+                                                                   }
+                                                   },
+                                                   {
+                                                       "name":  "Delete",
+                                                       "request":  {
+                                                                       "method":  "DELETE",
+                                                                       "header":  [
+
+                                                                                  ],
+                                                                       "auth":  {
+                                                                                    "type":  "bearer",
+                                                                                    "bearer":  {
+                                                                                                   "key":  "token",
+                                                                                                   "value":  "{{bearer_token}}",
+                                                                                                   "type":  "string"
+                                                                                               }
+                                                                                },
+                                                                       "description":  "",
+                                                                       "url":  {
+                                                                                   "raw":  "{{api_url}}/v1/master-data/kelurahan/768a6a8d-462a-4ed5-b959-48dea06b7ea1",
+                                                                                   "protocol":  "",
+                                                                                   "host":  [
+                                                                                                "{{api_url}}"
+                                                                                            ],
+                                                                                   "path":  [
+                                                                                                "v1",
+                                                                                                "master-data",
+                                                                                                "kelurahan",
+                                                                                                "768a6a8d-462a-4ed5-b959-48dea06b7ea1"
+                                                                                            ],
+                                                                                   "query":  [
+
+                                                                                             ],
+                                                                                   "variable":  [
+
+                                                                                                ]
+                                                                               }
+                                                                   }
+                                                   }
+                                               ]
+                                  }
+                              ]
+                 },
+                 {
+                     "name":  "References",
+                     "item":  {
+                                  "name":  "Roles",
+                                  "request":  {
+                                                  "method":  "GET",
+                                                  "header":  [
+                                                                 {
+                                                                     "key":  "Accept",
+                                                                     "value":  "application/json",
+                                                                     "description":  "",
+                                                                     "disabled":  false,
+                                                                     "type":  "default"
+                                                                 }
+                                                             ],
+                                                  "auth":  {
+                                                               "type":  "bearer",
+                                                               "bearer":  {
+                                                                              "key":  "token",
+                                                                              "value":  "{{bearer_token}}",
+                                                                              "type":  "string"
+                                                                          }
+                                                           },
+                                                  "description":  "",
+                                                  "url":  {
+                                                              "raw":  "{{api_url}}/v1/references/roles",
+                                                              "protocol":  "",
+                                                              "host":  [
+                                                                           "{{api_url}}"
+                                                                       ],
+                                                              "path":  [
+                                                                           "v1",
+                                                                           "references",
+                                                                           "roles"
+                                                                       ],
+                                                              "query":  [
+
+                                                                        ],
+                                                              "variable":  [
+
+                                                                           ]
+                                                          }
+                                              }
+                              }
+                 }
+             ],
+    "variable":  [
+                     {
+                         "key":  "api_url",
+                         "value":  "",
+                         "type":  "default"
+                     },
+                     {
+                         "key":  "bearer_token",
+                         "value":  "",
+                         "type":  "default"
+                     }
+                 ]
+}
